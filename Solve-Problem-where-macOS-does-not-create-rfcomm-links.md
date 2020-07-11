@@ -15,7 +15,7 @@ Things that worked somehow (I can't quite remember all steps)
 
   
   - It might be that I removed the Device in the Bluetooth settings before performing this steps (can't remember)
-  - It might be that I switched the Device of during boot up of the Mac and only turned it on afterwards (can't remember)
+  - It might be that I switched the Device of during boot up of the Mac and only turned it on afterwards (can't remember)   
 2. 
   - In Apples `Bluetooth Explorer` (available with developer account):
   - Go to `Tools`&rarr;`Modify Software and Device Configuration`
